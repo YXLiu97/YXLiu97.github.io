@@ -12,5 +12,32 @@
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 
+<script>
+(() => {
+  const root = document.documentElement;
+  let theme;
+  try { theme = localStorage.getItem('theme'); } catch {}
+  if (theme !== 'dark' && theme !== 'light') {
+    theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  root.dataset.theme = theme;
+  document.addEventListener('DOMContentLoaded', () => {
+    const toggle = document.getElementById('color-mode');
+    if (!toggle) return;
+    function update() {
+      const dark = root.dataset.theme === 'dark';
+      toggle.setAttribute('aria-pressed', String(dark));
+      toggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+    update();
+    toggle.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      update();
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+    });
+  });
+})();
+</script>
+
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">

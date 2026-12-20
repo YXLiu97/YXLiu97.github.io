@@ -82,6 +82,23 @@
 
 
 .primary-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  #color-mode {
+    display: grid;
+    place-items: center;
+    flex: 0 0 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--global-text-color);
+    cursor: pointer;
+
+    &[aria-pressed="false"] .sun, &[aria-pressed="true"] .moon { display: none; }
+  }
   ul {
     display: flex;
     align-items: center;
@@ -98,8 +115,8 @@
   }
 
   @media (max-width: 540px) {
-    ul { column-gap: 4vw; }
+    ul { column-gap: 3vw; }
     .masthead__menu-item--lg { padding-right: 0; }
-    a { font-size: min(1rem, 4.4vw); }
+    a { font-size: min(1rem, 4vw); }
   }
 }
