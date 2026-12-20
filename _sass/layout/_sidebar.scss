@@ -307,6 +307,16 @@
 
   li {
     white-space: nowrap;
+
+    &.author__desktop {
+      white-space: normal;
+      text-wrap: balance;
+      padding-left: 1.65em;
+      text-indent: -1.65em;
+      line-height: 1.5;
+
+      i { text-indent: 0; }
+    }
   }
 
   a {
