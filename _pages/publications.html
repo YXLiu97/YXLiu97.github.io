@@ -1,36 +1,27 @@
 ---
 layout: archive
-title: "Publications"
-permalink: /publications/
+title: "Research"
+permalink: /research/
+redirect_from:
+  - /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
+{% for group in site.data.research %}
+<section class="research-list">
+  <h2 id="{{ group.heading | slugify }}">{{ group.heading }}</h2>
+  <ol reversed>
+    {% for paper in group.papers %}
+    <li>
+      {{ paper.title | escape }}{% if paper.collaborators %} (joint with {{ paper.collaborators | escape }}){% endif %}.<br>
+      {% if paper.doi %}
+        <a href="https://doi.org/{{ paper.doi }}"><em>{{ paper.journal | escape }}</em> {{ paper.citation | escape }}</a>
       {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+      {% if paper.arxiv %}
+        <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>
+      {% endif %}
+    </li>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </ol>
+</section>
+{% endfor %}

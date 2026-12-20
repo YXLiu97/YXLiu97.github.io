@@ -1,0 +1,17 @@
+# List papers newest first. A publication can have both a DOI and an arXiv link.
+- heading: Publications
+  papers:
+    - title: "Preservation of log-concavity on linear transformations"
+      collaborators: "Qiqi Xiao"
+      journal: "Discrete Mathematics"
+      citation: "349 (2026), 115083"
+      doi: "10.1016/j.disc.2026.115083"
+
+- heading: Preprints
+  papers:
+    - title: "Preservations of log-convexity on linear transformations"
+      collaborators: "Yanni Pei"
+      arxiv: "2612.15581"
+    - title: "Preservation of log-concavity under Hadamard products"
+      collaborators: "Jianxi Mao"
+      arxiv: "2609.11589"
