@@ -1,7 +1,6 @@
 ---
 permalink: /
 title: "About Me"
-home_name_zh: "刘延鑫"
 avatar_only: true
 author_profile: true
 redirect_from:

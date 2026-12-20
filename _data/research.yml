@@ -1,17 +1,60 @@
-# List papers newest first. A publication can have both a DOI and an arXiv link.
+# Newest first within each section. Keep identifiers quoted.
 - heading: Publications
   papers:
+    - title: "On the total positivity of transformation matrices"
+      collaborators: "Jianxi Mao"
+      journal: "Discrete Applied Mathematics"
+      volume: 397
+      year: 2027
+      doi: "10.1016/j.dam.2026.09.029"
+      arxiv: "2607.01577"
+
+    - title: "Analytic properties of generalized Morgan-Voyce polynomials"
+      collaborators: "Hongjuan Lin, Yanni Pei, and Xin Zhao"
+      journal: "Results in Mathematics"
+      volume: 81
+      year: 2026
+      doi: "10.1007/s00025-026-02693-6"
+
+    - title: "An accurate method for the LU decomposition of amazing matrices"
+      collaborators: "Jorge Ballarín, Jorge Delgado, Héctor Orera, and Juan Manuel Peña"
+      journal: "Linear Algebra and its Applications"
+      volume: 740
+      year: 2026
+      doi: "10.1016/j.laa.2026.03.014"
+
     - title: "Preservation of log-concavity on linear transformations"
       collaborators: "Qiqi Xiao"
       journal: "Discrete Mathematics"
-      citation: "349 (2026), 115083"
+      volume: 349
+      year: 2026
       doi: "10.1016/j.disc.2026.115083"
+
+    - title: "Generalized Delannoy matrices and their combinatorial properties"
+      collaborators: "Yidong Sun and Di Zhao"
+      journal: "Graphs and Combinatorics"
+      volume: 39
+      year: 2023
+      doi: "10.1007/s00373-023-02614-2"
 
 - heading: Preprints
   papers:
     - title: "Preservations of log-convexity on linear transformations"
       collaborators: "Yanni Pei"
       arxiv: "2612.15581"
+
+    - title: "Real-rootedness of dual Chow polynomials of paving matroids"
+      collaborators: "Lijie Wang and Qiqi Xiao"
+      arxiv: "2611.40956"
+
+    - title: "A weighted inequality for matroid flats and log-concavity of Whitney numbers"
+      collaborators: "Yuxian Dong"
+      arxiv: "2610.29893"
+
+    - title: "Infinite log-concavity of the Taylor coefficients of the Riemann xi-function"
+      collaborators: "Jianxi Mao"
+      arxiv: "2610.04972"
+
     - title: "Preservation of log-concavity under Hadamard products"
       collaborators: "Jianxi Mao"
       arxiv: "2609.11589"

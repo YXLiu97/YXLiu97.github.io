@@ -10,6 +10,7 @@
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Yanxin Liu"
+home_name_zh             : "刘延鑫"
 title_separator          : "-"
 name                     : &name "Yanxin Liu"
 description              : &description "Yanxin Liu, Dalian University of Technology. Research in combinatorics."   # Update this with a general description of your site, this is the default if not overridden by a page
