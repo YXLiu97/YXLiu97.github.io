@@ -102,7 +102,7 @@
   ul {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     column-gap: 2rem;
   }
 
@@ -114,9 +114,13 @@
     &:hover { color: var(--global-masthead-link-color-hover); }
   }
 
-  @media (max-width: 540px) {
-    ul { column-gap: 3vw; }
+  @media (max-width: 640px) {
+    ul { column-gap: 4vw; }
     .masthead__menu-item--lg { padding-right: 0; }
-    a { font-size: min(1rem, 4vw); }
+  }
+
+  @media (max-width: 420px) {
+    ul { column-gap: 3vw; }
+    a { font-size: 3.9vw; }
   }
 }

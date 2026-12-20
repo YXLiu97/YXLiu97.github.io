@@ -441,3 +441,17 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+
+.page__content .home-profile {
+  max-width: 65ch;
+  line-height: 1.8;
+
+  h2 {
+    margin: 2.25rem 0 1rem;
+  }
+
+  p {
+    margin: 0 0 0.75rem;
+  }
+}
