@@ -10,7 +10,6 @@ redirect_from:
 
 <div class="home-profile" markdown="1">
 
-I am affiliated with Dalian University of Technology.
 
 Email: [yxliu10@163.com](mailto:yxliu10@163.com)
 
