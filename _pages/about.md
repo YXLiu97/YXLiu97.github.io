@@ -19,10 +19,8 @@ My research interests are in enumerative combinatorics, the geometry of polynomi
 
 ## Education
 
-*Sample entries only.*
-
-- **Ph.D.** — Northbridge University
-- **M.Sc.** — Westlake Institute of Mathematics
-- **B.Sc.** — Eastfield University
+- **Ph.D.** — 
+- **M.Sc.** — 
+- **B.Sc.** — 
 
 </div>
