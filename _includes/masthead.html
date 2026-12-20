@@ -5,7 +5,7 @@
       <nav class="primary-nav" aria-label="Main">
         <ul>
           <li class="masthead__menu-item masthead__menu-item--lg {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
-            <a href="{{ base_path }}/">{{ site.title }}</a>
+            <a href="{{ base_path }}/">{{ site.title }}{% if page.home_name_zh %} <span class="home-name-zh" lang="zh-Hans">({{ page.home_name_zh }})</span>{% endif %}</a>
           </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}

@@ -119,6 +119,11 @@
     .masthead__menu-item--lg { padding-right: 0; }
   }
 
+  @media (max-width: 440px) {
+    .masthead__menu-item--lg a { line-height: 1.2; padding: 0.2rem 0; }
+    .home-name-zh { display: block; text-align: center; }
+  }
+
   @media (max-width: 420px) {
     ul { column-gap: 3vw; }
     a { font-size: 3.9vw; }
