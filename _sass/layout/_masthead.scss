@@ -79,3 +79,27 @@
   border-bottom: 2px solid var(--global-text-color);
   /* No need to repeat pointer-events and cursor here */
 }
+
+
+.primary-nav {
+  ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 2rem;
+  }
+
+  a {
+    display: block;
+    padding: 0.5rem 0;
+    color: var(--global-masthead-link-color);
+
+    &:hover { color: var(--global-masthead-link-color-hover); }
+  }
+
+  @media (max-width: 540px) {
+    ul { column-gap: 4vw; }
+    .masthead__menu-item--lg { padding-right: 0; }
+    a { font-size: min(1rem, 4.4vw); }
+  }
+}
