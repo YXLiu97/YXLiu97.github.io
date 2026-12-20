@@ -39,7 +39,7 @@
 
 - heading: Preprints
   papers:
-    - title: "Preservations of log-convexity on linear transformations"
+    - title: "Preservation of log-convexity on linear transformations"
       collaborators: "Yanni Pei"
       arxiv: "2612.15581"
 
@@ -48,7 +48,7 @@
       arxiv: "2611.40956"
 
     - title: "A weighted inequality for matroid flats and log-concavity of Whitney numbers"
-      collaborators: "Yuxian Dong"
+      collaborators: "Yuxian Dong and Jianxi Mao"
       arxiv: "2610.29893"
 
     - title: "Infinite log-concavity of the Taylor coefficients of the Riemann xi-function"
