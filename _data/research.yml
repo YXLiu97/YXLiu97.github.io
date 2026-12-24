@@ -1,6 +1,12 @@
 # Newest first within each section. Keep identifiers quoted.
 - heading: Publications
   papers:
+    - title: "Preservation of log-concavity under Hadamard products"
+      collaborators: "Jianxi Mao"
+      status: "to appear"
+      journal: "Proceedings of the American Mathematical Society"
+      arxiv: "2609.11589"
+
     - title: "On the total positivity of transformation matrices"
       collaborators: "Jianxi Mao"
       journal: "Discrete Applied Mathematics"
@@ -54,7 +60,3 @@
     - title: "Infinite log-concavity of the Taylor coefficients of the Riemann xi-function"
       collaborators: "Jianxi Mao"
       arxiv: "2610.04972"
-
-    - title: "Preservation of log-concavity under Hadamard products"
-      collaborators: "Jianxi Mao"
-      arxiv: "2609.11589"

@@ -15,11 +15,13 @@ full_width: true
     {% for paper in group.papers %}
     <li>
       {{ paper.title | escape }}{% if paper.collaborators %} (joint with {{ paper.collaborators | escape }}){% endif %}.<br>
-      {% if paper.doi %}
+      {% if paper.status == "to appear" %}
+        <em>to appear in</em> {{ paper.journal | escape }}
+      {% elsif paper.doi %}
         <a href="https://doi.org/{{ paper.doi }}"><em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong> ({{ paper.year }})</a>
       {% endif %}
       {% if paper.arxiv %}
-        {% if paper.doi %}<br>{% endif %}
+        {% if paper.doi or paper.status == "to appear" %}<br>{% endif %}
         <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv:{{ paper.arxiv }}</a>
       {% endif %}
     </li>
